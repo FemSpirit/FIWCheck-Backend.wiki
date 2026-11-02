@@ -90,3 +90,7 @@ Wenn du deine Sprachkenntnisse (vor allem in Englisch oder einer anderen zugelas
   * Ausnahme: Wenn du am Ende des 5. Studienplansemesters erst 141 statt 151 ECTS hast (dir also noch Module im Umfang von maximal 10 ECTS fehlen), wirst du trotzdem zugelassen.
 * das Abschlusskolloquium ist die Modulprüfung im Modul Bachelorseminar und Abschlusskolloquium --> Zum Kolloquium zugelassen, wenn 177 LP erreicht      einschließlich der erfolgreich bestandenen Bachelorarbeit
 * Berechnung der Bachelornote: Der Schnitt der relevanten Module macht 75 % der Endnote aus, die Bachelorarbeit 15 % und das Abschlusskolloquium 10 %
+
+***
+<h4>Studienpläne</h4>
+<img width="1160" height="3719" alt="FIW-studienplan-nach-regelstudienzeit" src="https://github.com/user-attachments/assets/9f4f16d8-f6ad-4cc1-a896-e513cffefeef" />
