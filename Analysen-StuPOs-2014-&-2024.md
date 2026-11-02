@@ -97,8 +97,4 @@ Wenn du deine Sprachkenntnisse (vor allem in Englisch oder einer anderen zugelas
 
 &nbsp;
 
-&nbsp;
-
-&nbsp;
-
 <img width="60%" height="60%" alt="FIW-studienplan-teilzeit" src="https://github.com/user-attachments/assets/6f36bc5c-2c3f-4bcf-a1d5-28897897f8cd" />
