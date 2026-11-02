@@ -92,5 +92,7 @@ Wenn du deine Sprachkenntnisse (vor allem in Englisch oder einer anderen zugelas
 * Berechnung der Bachelornote: Der Schnitt der relevanten Module macht 75 % der Endnote aus, die Bachelorarbeit 15 % und das Abschlusskolloquium 10 %
 
 ***
-<h4>Studienpläne</h4>
+<h4>Studienpläne (Regelstudienzeit & Teilzeit)</h4>
 <img width="60%" height="60%" alt="FIW-studienplan-nach-regelstudienzeit" src="https://github.com/user-attachments/assets/9f4f16d8-f6ad-4cc1-a896-e513cffefeef" />
+
+<img width="60%" height="60%" alt="FIW-studienplan-teilzeit" src="https://github.com/user-attachments/assets/6f36bc5c-2c3f-4bcf-a1d5-28897897f8cd" />
