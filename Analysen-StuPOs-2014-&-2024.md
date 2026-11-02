@@ -95,4 +95,10 @@ Wenn du deine Sprachkenntnisse (vor allem in Englisch oder einer anderen zugelas
 <h4>Studienpläne (Regelstudienzeit & Teilzeit)</h4>
 <img width="60%" height="60%" alt="FIW-studienplan-nach-regelstudienzeit" src="https://github.com/user-attachments/assets/9f4f16d8-f6ad-4cc1-a896-e513cffefeef" />
 
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
 <img width="60%" height="60%" alt="FIW-studienplan-teilzeit" src="https://github.com/user-attachments/assets/6f36bc5c-2c3f-4bcf-a1d5-28897897f8cd" />
