@@ -93,4 +93,4 @@ Wenn du deine Sprachkenntnisse (vor allem in Englisch oder einer anderen zugelas
 
 ***
 <h4>Studienpläne</h4>
-<img width="1160" height="3719" alt="FIW-studienplan-nach-regelstudienzeit" src="https://github.com/user-attachments/assets/9f4f16d8-f6ad-4cc1-a896-e513cffefeef" />
+<img width="60%" height="60%" alt="FIW-studienplan-nach-regelstudienzeit" src="https://github.com/user-attachments/assets/9f4f16d8-f6ad-4cc1-a896-e513cffefeef" />
