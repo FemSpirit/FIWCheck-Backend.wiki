@@ -3,6 +3,7 @@
 
 <h2>StuPo 2014</h2>
 <p>Die Analyse der StuPO 2014 befindet sich in der nachfolgenden PDF</p>
+
 [StuPo2014_Analyse_Oromia.pdf](https://github.com/user-attachments/files/34244722/StuPo2014_Analyse_Oromia.pdf)
 
 ***
