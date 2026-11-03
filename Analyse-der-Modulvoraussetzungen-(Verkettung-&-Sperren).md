@@ -19,9 +19,9 @@ Für den Validierungs-Algorithmus der App müssen folgende strikte Sperren einge
 | :--- | :--- | :--- |
 | **B34 Softwareentwicklungsprojekt** | `B11 (Prog 1)` | Belegung sperren, wenn B11 fehlt |
 | **B56 Projekte in der Wirtschaft** | `B34 (Softwareentw.-Projekt)` | Belegung sperren, wenn B34 fehlt |
-| **B43 Fachpraktikum** | Mindestens 60 LP gesamt | Blockieren, wenn `Summe(LP_bestanden) < 60` |
-| **B65.1 Bachelorseminar** | Siehe §13 StuPO | Vorbehaltlich Credit-Hürde |
-| **B66 Bachelorarbeit** | Siehe §12 StuPO | Vorbehaltlich Credit-Hürde |
+| **B43 Fachpraktikum** | Min. `60 ECTS` gesamt | Blockieren, wenn `Summe(LP_bestanden) < 60` |
+| **B65.1 Bachelorseminar** | Min. `177 ECTS` (einschl. erfolgreich bestandener BA-Arbeit) (s. §13 StuPO) | Vorbehaltlich Credit-Hürde |
+| **B66 Bachelorarbeit** | Min. `151 ECTS` (außerdem noch "Sonderregelung" (s. §12 StuPO) | Vorbehaltlich Credit-Hürde |
 
 ---
 
@@ -69,14 +69,6 @@ Diese Abhängigkeiten erzeugen bei Belegungsfehlern eine **Warnung** in der App 
 | **B56 (Projekte in der Wirtschaft)** | NV: `B34 (Softwareentw.-Projekt` | **AND** | EV: `B21 (Prog 2)` |
 | **B61 (Modellierung Informationssys.)** | | | EV: `B33 (Datenbanken)` **AND** `B51 (HCI)` |
 | **B62 (Projekte in der Wirtschaft)** | | | `B14 (BWL 1)`**AND** `B25 (BWL 2)` |
-
-### Weitere Voraussetzungen
-| Ziel-Modul | Voraussetzungsart | Voraussetzung |
-| :--- | :--- | :--- |
-| **B43 (Fachpraktikum)** | ECTS-basierter Schwellenwert | NV: mindestens `60 ECTS` in absolvierten Modulen (user.earnedECTS >= 60) |
-| Prüfungsordnungs-Paragraphen (§)
-| **B65 (Bachelorseminar und Abschlusskolloquium)** | ECTS-basierter Schwellenwert & Prüfungsordnungs-Paragraphen (§13) |
-| **B66 (Bachelorarbeit)** | ECTS-basierter Schwellenwert & Prüfungsordnungs-Paragraphen (§12) |
 
 ---
 
