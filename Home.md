@@ -7,7 +7,7 @@ Für unsere Projektdokumentation nutzen wir neben dem Wiki ein [Miro-Board](http
 
 **Review anfragen:** Wenn der Inhalt steht, stellt Person A den Header auf `🔵 Bereit für Review` und schickt den Link kurz im Team-Chat (oder verlinkt den Reviewer in einer kurzen Nachricht).
 
-**Prüfen & Freigeben:** Person B liest die Seite durch. Ist alles in Ordnung, ändert Person B den Header auf `🟢 Freigegeben` und trägt sich als Reviewer  und das aktuelle Datum ein.
+**Prüfen & Freigeben:** Person B liest die Seite durch. Ist alles in Ordnung, ändert Person B den Header auf `🟢 Freigegeben` (und trägt sich ggf. noch als Reviewer)  und das aktuelle Datum ein.
 
 #### Vorlage Status-Header
 
