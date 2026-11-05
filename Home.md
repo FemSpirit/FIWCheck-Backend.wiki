@@ -5,7 +5,7 @@ Für unsere Projektdokumentation nutzen wir neben dem Wiki ein [Miro-Board](http
 ### Ablauf
 **Erstellen:** Person A schreibt die Wiki-Seite und setzt den Header auf `🟡 In Bearbeitung`.
 
-**Review anfragen:** Wenn der Inhalt steht, stellt Person A den Header auf `🔵 Bereit für Review` und schickt den Link kurz in euren Team-Chat (oder verlinkt den Reviewer in einer kurzen Nachricht).
+**Review anfragen:** Wenn der Inhalt steht, stellt Person A den Header auf `🔵 Bereit für Review` und schickt den Link kurz im Team-Chat (oder verlinkt den Reviewer in einer kurzen Nachricht).
 
 **Prüfen & Freigeben:** Person B liest die Seite durch. Ist alles in Ordnung, ändert Person B den Header auf `🟢 Freigegeben` und trägt sich als Reviewer  und das aktuelle Datum ein.
 
