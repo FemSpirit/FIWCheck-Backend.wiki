@@ -1,3 +1,4 @@
+🔵 Bereit für Review
 # Beispiel: Ablauf der Studienplanerstellung, wie eine Studierende im **FIWCheck-Frontend** einen gültigen Studienplan im Teilzeitmodus (10 Semester) zusammenstellt und wie die Anwendung den bisherigen **Leistungsstand** sowie Notwendige Voraussetzungen prüft.
 
 ---
