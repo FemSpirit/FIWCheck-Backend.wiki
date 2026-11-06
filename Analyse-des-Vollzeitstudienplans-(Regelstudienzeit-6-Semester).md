@@ -1,16 +1,15 @@
 ## Analyse des Vollzeitstudienplans (Regelstudienzeit 6 Semester)
 
-folgende Analyse muss noch auf Korrektheit geprüft werden (KI-Vorschlag)
 
 ### 1. Rahmendaten & Arbeitslast (ECTS / Workload)
 * **Gesamtzahl ECTS:** 180 LP (1 LP = 30 Arbeitsstunden)
 * **Ziel-Verteilung pro Semester:**
-  * Sem 1: 30 LP | 18 SWS
-  * Sem 2: 30 LP | 16 SWS
-  * Sem 3: 30 LP | 20 SWS
-  * Sem 4: 30 LP | 6 SWS (Fachpraktikum)
-  * Sem 5: 31 LP | 18 SWS (Mobilitätssemester)
-  * Sem 6: 29 LP | 7 SWS (+ Abschlussarbeit)
+  * **Semester 1:** 30 LP | 24 SWS
+  * **Semester 2:** 30 LP | 24 SWS
+  * **Semester 3:** 30 LP | 22 SWS
+  * **Semester 4:** 30 LP | 6 SWS (Fachpraktikum)
+  * **Semester 5:** 31 LP | 22 SWS (Mobilitätssemester)
+  * **Semester 6:** 29 LP | 11 SWS (inkl. Bachelorseminar)
 * **Validierungsregeln für die App:**
   * `Regel-V01 (Arbeitslast):` Die Standard-Belegung muss auf ~30 LP pro Semester ausgelegt sein. Warnung ausgeben, wenn Belegung in Vollzeit < 20 LP oder > 35 LP liegt.
 
