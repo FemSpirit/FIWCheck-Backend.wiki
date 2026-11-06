@@ -1,3 +1,4 @@
+🔵 Bereit für Review
 # Beispiel: Ablauf der Studienplanerstellung, wie ein Studierender im **FIWCheck-Frontend** einen gültigen Studienplan zusammenstellt und wie die Anwendung die Eingaben automatisch validiert.
 
 ---
@@ -38,6 +39,3 @@ Bei erfolgreicher Validierung würde der Server an das Frontend mit folgender JS
   "validationErrors": [],
   "warnings": []
 }
-
----
-🔵 Bereit für Review
