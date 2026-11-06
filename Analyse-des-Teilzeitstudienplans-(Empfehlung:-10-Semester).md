@@ -1,6 +1,5 @@
 ## Analyse des Teilzeitstudienplans (Empfehlung: 10 Semester)
 
-folgende Analyse muss noch auf Korrektheit geprüft werden (KI-Vorschlag)
 
 ### 1. Rahmendaten & Arbeitslast (ECTS / Workload im Teilzeitmodell)
 * **Gesamtzahl ECTS:** 180 LP (Regelstudienzeit im Teilzeitmodell: 10 Semester)
