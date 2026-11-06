@@ -38,3 +38,6 @@ Bei erfolgreicher Validierung würde der Server an das Frontend mit folgender JS
   "validationErrors": [],
   "warnings": []
 }
+
+---
+🔵 Bereit für Review
