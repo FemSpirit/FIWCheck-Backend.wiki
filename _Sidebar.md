@@ -9,7 +9,7 @@
   * [[Analyse des Teilzeitstudienplans (Empfehlung: 10 Semester)]]
   * [[Beispiel für einen gültigen Vollzeitstudiumplan]]
   * [[Beispiel für einen Teilzeitstudiumplan]]
-  * [[Beispiel für einen ungültigen Studiumplan]]
+  * [[Beispiel für einen ungültigen Studienplan]]
 
 * **Systemarchitektur & -design**
   * [[ER Modell]]
