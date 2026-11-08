@@ -1,5 +1,9 @@
-## Analyse des Teilzeitstudienplans (Empfehlung: 10 Semester)
+> 📌 **Status:** `🟢 Freigegeben`  
+> 👤 **Autorin:** @annika-schwarz  
+> 🔍 **Review:** @MelaniJov  
+> 📅 **Zuletzt geprüft:** 06.11.2026
 
+## Analyse des Teilzeitstudienplans (Empfehlung: 10 Semester)
 
 ### 1. Rahmendaten & Arbeitslast (ECTS / Workload im Teilzeitmodell)
 * **Gesamtzahl ECTS:** 180 LP (Regelstudienzeit im Teilzeitmodell: 10 Semester)
