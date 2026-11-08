@@ -1,7 +1,7 @@
-> 📌 **Status:** `🟢 Freigegeben`  
+> 📌 **Status:** `🔵 Bereit für Review`   
 > 👤 **Autorin:** @annika-schwarz (Zusammentragen der Team-Ergebnisse)  
-> 🔍 **Review:** @MelaniJov  
-> 📅 **Zuletzt geprüft:** 06.11.2026
+> 🔍 **Review:** @teammitglied  
+> 📅 **Zuletzt geprüft:** dd.mm.2026
 
 <h2>Äquivalenztabelle StuPOs 2014 & 2024</h2>
 <img width="60%" height="60%" alt="image" src="https://github.com/user-attachments/assets/78c72963-f763-462f-91f9-664ec875eebe" />
