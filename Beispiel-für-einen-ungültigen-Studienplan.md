@@ -1,4 +1,8 @@
-🔵 Bereit für Review
+> 📌 **Status:** `🔵 Bereit für Review`  
+> 👤 **Autorin:** @MelaniJov  
+> 🔍 **Review:** @teammitglied-name  
+> 📅 **Zuletzt geprüft:** dd.mm.2026
+
 ## Ein Studierender stellt sich folgenden fehlerhaften Studienplan zusammen:
 
 * **Semester 1 (25 ECTS):** B12, B13, B14, B15, B16 (Hinweis: **B11 Programmierung 1 wurde NICHT belegt**)
