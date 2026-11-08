@@ -1,3 +1,8 @@
+> 📌 **Status:** `🟢 Freigegeben`  
+> 👤 **Autorin:** @annika-schwarz  
+> 🔍 **Review:** @MelaniJov  
+> 📅 **Zuletzt geprüft:** 06.11.2026
+
 ## Analyse der Modulvoraussetzungen (Verkettung & Sperren)
 
 ### 1. Differenzierung der Voraussetzungstypen
