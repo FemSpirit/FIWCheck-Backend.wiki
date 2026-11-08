@@ -1,7 +1,7 @@
-> 📌 **Status:** `🟢 Freigegeben`  
+> 📌 **Status:** `🔵 Bereit für Review`    
 > 👤 **Autorin:** @annika-schwarz  
-> 🔍 **Review:** @MelaniJov  
-> 📅 **Zuletzt geprüft:** 06.11.2026
+> 🔍 **Review:** @teammitglied 
+> 📅 **Zuletzt geprüft:** dd.mm.2026
 
 ## Analyse der Modulvoraussetzungen (Verkettung & Sperren)
 
