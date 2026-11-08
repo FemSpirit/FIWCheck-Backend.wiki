@@ -1,5 +1,5 @@
 > 📌 **Status:** `🟢 Freigegeben`  
-> 👤 **Autorin:** @annika-schwarz (Zusammentragen der Team-Ergebnisse)
+> 👤 **Autorin:** @annika-schwarz (Zusammentragen der Team-Ergebnisse)  
 > 🔍 **Review:** @MelaniJov  
 > 📅 **Zuletzt geprüft:** 06.11.2026
 
