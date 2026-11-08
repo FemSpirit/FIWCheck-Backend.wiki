@@ -1,5 +1,9 @@
-## Analyse des Vollzeitstudienplans (Regelstudienzeit 6 Semester)
+> 📌 **Status:** `🟢 Freigegeben`  
+> 👤 **Autorin:** @annika-schwarz (Zusammentragen der Team-Ergebnisse)  
+> 🔍 **Review:** @MelaniJov  
+> 📅 **Zuletzt geprüft:** 06.11.2026
 
+## Analyse des Vollzeitstudienplans (Regelstudienzeit 6 Semester)
 
 ### 1. Rahmendaten & Arbeitslast (ECTS / Workload)
 * **Gesamtzahl ECTS:** 180 LP (1 LP = 30 Arbeitsstunden)
