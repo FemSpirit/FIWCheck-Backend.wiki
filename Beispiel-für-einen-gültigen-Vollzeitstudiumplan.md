@@ -1,4 +1,8 @@
-🔵 Bereit für Review
+> 📌 **Status:** `🔵 Bereit für Review`  
+> 👤 **Autorin:** @MelaniJov  
+> 🔍 **Review:** @teammitglied-name  
+> 📅 **Zuletzt geprüft:** dd.mm.2026
+
 # Beispiel: Ablauf der Studienplanerstellung, wie ein Studierender im **FIWCheck-Frontend** einen gültigen Studienplan zusammenstellt und wie die Anwendung die Eingaben automatisch validiert.
 
 ---
