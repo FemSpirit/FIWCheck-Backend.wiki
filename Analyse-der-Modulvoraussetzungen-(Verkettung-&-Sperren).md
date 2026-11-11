@@ -126,7 +126,7 @@ graph TD
     %% --- VERKNÜPFUNGEN / KANTEN ---
 
     %% Programmier- & SE-Strang
-    B11 --> B21
+    B11 --> |EV| B21
     B11 --> B23
     B11 --> B24
     B11 --> B34
