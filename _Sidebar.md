@@ -17,4 +17,4 @@
   * [[ER Modell]]
 
 * **Projektorganisation**
-  * [[Team Charta Working Agreements]]
+  * [[Team Charta ‐ Working Agreements]]
