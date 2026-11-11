@@ -1,7 +1,9 @@
 ### Projektdokumentation
 
 * [[Home]]
+
 * **Produkt**
+
 * **Anforderungen & Analysen**
   * [[Domain Knowledge StuPOs]]
   * [[Analyse der Modulvoraussetzungen (Verkettung & Sperren)]]
@@ -13,4 +15,6 @@
 
 * **Systemarchitektur & -design**
   * [[ER Modell]]
+
 * **Projektorganisation**
+  * [[Team Charta Working Agreements]]
