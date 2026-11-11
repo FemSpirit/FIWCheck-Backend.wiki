@@ -92,12 +92,17 @@ Wenn du deine Sprachkenntnisse (vor allem in Englisch oder einer anderen zugelas
 * Anstelle eines der curricular vorgesehenen Wahlpflichtmodule B41 (Wirtschafts-)Informatik 1 oder B54 (Wirtschafts-)Informatik 2 ist es den Studierenden nach Zustimmung durch den Prüfungsausschuss und Maßgabe freier Plätze gestattet, ein interdisziplinäres (oder Makro-) Projekt die eigenen oder anderen Fachbereiche der HTW Berlin zu absolvieren.
 * Prog1, BWL1, Mathematik1 und 1. Fremdsprache 1 fließen weder in die Abschlussnote ein, noch erscheinen sie auf dem Bachelorzeugnis
 * Rechnerarchitektur/Betriebssysteme und Grundlegende Konzepte der Informatik stehen zwar auf dem Zeugnis, zählen aber ebenfalls nicht für die Endnote
-* Zulassung Bachelorarbeit: mind. 151 LP erfolgreich abgeschlossen
+* Zulassung Bachelorarbeit: mind. 151 LP erfolgreich abgeschlossen & alle Module der ersten drei Studienplansemester erfolgreich abgeschlossen (Rahmen-StuPO HTW)
   * Ausnahme: Wenn du am Ende des 5. Studienplansemesters erst 141 statt 151 ECTS hast (dir also noch Module im Umfang von maximal 10 ECTS fehlen), wirst du trotzdem zugelassen.
 * das Abschlusskolloquium ist die Modulprüfung im Modul Bachelorseminar und Abschlusskolloquium --> Zum Kolloquium zugelassen, wenn 177 LP erreicht      einschließlich der erfolgreich bestandenen Bachelorarbeit
 * Berechnung der Bachelornote: Der Schnitt der relevanten Module macht 75 % der Endnote aus, die Bachelorarbeit 15 % und das Abschlusskolloquium 10 %
 
 ***
+<h4>Wahpflichtmodule</h4>
+<img width="60%" height="60%" alt="Wahlpflichtfaecher" src="https://github.com/user-attachments/assets/6178365f-1a39-4097-91d8-c92914442907" />
+
+***
+
 <h4>Studienpläne (Regelstudienzeit & Teilzeit)</h4>
 <img width="60%" height="60%" alt="FIW-studienplan-nach-regelstudienzeit" src="https://github.com/user-attachments/assets/9f4f16d8-f6ad-4cc1-a896-e513cffefeef" />
 
