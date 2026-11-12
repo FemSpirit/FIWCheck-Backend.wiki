@@ -1,5 +1,16 @@
 Im Folgenden halten wir fest, wie wir zusammenarbeiten möchten. Diese Wiki-Seite dient dabei als Single Source of Truth, kann aber auch bei Anpassungsbedarf und nach gemeinsamen Beschlüssen laufend angepasst und erweitert werden.
 
+## Meetings & Kommunikation 
+
+Rollen: Fokusser,Timekeeper, Protokoll
+Pro Woche werden via Glücksrad immer am Do die Rollen zugewiesen 
+
+Meetings werden protokolliert und in der HTW Cloud unter Protolle abgelegt. Die Dateibenennung folgt dem Schema: yyyy-mm-dd_Protokoll_[Projekttag oder Weekly]
+
+Nach Erstellung PR: kurzer Hinweis in WhatsApp mit Kennzeichnung FE oder BE, #Nr und kurze Beschreibung
+
+Nach Merge: kurzer Hinweis in WhatsApp "bitte BE/FE pullen"
+
 ## Git & GitHub
 
 ### Branch für eine Task im Kanban-Board erstellen
@@ -45,4 +56,4 @@ Workflow & Task-Management
 2. Status: Verschiebt den Task direkt auf „In Progress“, sobald ihr daran arbeitet.
 3. Umsetzung: Code bearbeiten unter Beachtung der Commit-Regeln.
 
-## JavaDoc
+## Java.Doc
