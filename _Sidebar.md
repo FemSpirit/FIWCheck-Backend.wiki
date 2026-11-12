@@ -18,3 +18,9 @@
 
 * **Projektorganisation**
   * [[Team Charta ‐ Working Agreements]]
+
+* **Frontend**
+  * [[Prototyp]]
+  * [[Seiten und ihere funktionen]]
+  * [[Farben und Typografie]]
+
