@@ -40,4 +40,9 @@ Release-Management:
 
 ## GitHub-Wiki
 
+Workflow & Task-Management
+1. Zuweisung: Tragt euch selbst den Tasks im GitHub-Board zu.
+2. Status: Verschiebt den Task direkt auf „In Progress“, sobald ihr daran arbeitet.
+3. Umsetzung: Code bearbeiten unter Beachtung der Commit-Regeln.
+
 ## JavaDoc
