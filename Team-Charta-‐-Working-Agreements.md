@@ -9,6 +9,29 @@ In der Task rechts unter "Development" "create Branch" klicken. Bei der Erstellu
 
 ### Änderungen adden & Commits im feature-branch erstellen (Benennung)
 
+Commit-Regeln:
+▪ Umfang: Nicht zu viele kleine Einzelschritte committen. Mindestens 3 Dateien
+zusammenfassen.
+▪ Format: Am Anfang jedes Commits bitte ein Kürzel (Conventional Commits) 
+verwenden:
+Code-Änderungen & Entwicklung:
+❖ feat: Neue Funktion für den Nutzer.
+❖ fix: Fehlerbehebung (Bugfix).
+❖ refactor: Code-Änderung ohne Funktionsänderung (aufräumen, 
+umbenennen, Struktur verbessern).
+❖ perf: Leistungs- oder Geschwindigkeitsverbesserung.
+Dokumentation & Qualitätssicherung:
+❖ docs: Reine Dokumentationsänderungen (README, Kommentare, Wikis).
+❖ test: Tests hinzufügen oder korrigieren (Unit-/Integration-Tests).
+❖ style: Formatierung, Leerzeichen, Semikolons (keine Logikänderung).
+Infrastruktur & Prozesse:
+❖ chore: Routineaufgaben (Build-Tools, .gitignore, Dependencies updaten).
+❖ ci: CI/CD-Konfigurationen (GitHub Actions, GitLab CI).
+❖ build: Änderungen am Build-System (npm, Maven, Gradle, pip).
+Release-Management:
+❖ release: Neues Release / Versionsnummer erhöhen.
+❖ revert: Vorherigen Commit rückgängig machen.
+
 ### Feature-Branch aufs Remote Repository pushen & Pull Request stellen
 
 ### Pull Request reviewen & Mergen (mit und ohne Konflikte)
