@@ -34,7 +34,7 @@ Der klickbare Prototyp zeigt, wie FiwCheck aussehen und funktionieren soll. Er d
 | Modulübersicht | Nachschlagen (Module, StuPO) | nichts belegen oder benoten |
 | Noten | Ergebnisse eintragen | nichts belegen |
 | Statistik | Fortschritt ansehen | nichts ändern |
-| Kalender | Termine | nichts ändern |
+| Kalender | Termine |  |
 
 ## Ablauf eines Moduls
 
