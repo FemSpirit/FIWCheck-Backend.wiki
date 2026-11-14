@@ -7,11 +7,13 @@
 
 ## Analyse der Modulvoraussetzungen (Verkettung & Sperren)
 
-### 0. Module ohne Voraussetzung (1. Fachsemester)
+### 0. Module ohne Voraussetzung
+
+**1. Fachsemester:**
 
 `B11 Prog 1`
 
-`B12 Rechnerarchitektur / BS`
+`B12 RABS`
 
 `B13 GKI`
 
@@ -19,7 +21,13 @@
 
 `B15 Mathe 1`
 
-`B16 1. Fremdsprache 1`
+`B16 Fremdsprache 1`
+
+**6. Fachsemester:**
+
+`B63 AWE 1`
+
+`B64 AWE 2`
 
 ### 1. Differenzierung der Voraussetzungstypen
 
@@ -38,8 +46,8 @@ Für den Validierungs-Algorithmus der App müssen folgende strikte Sperren einge
 
 | Ziel-Modul | Notwendige Voraussetzung (NV) | Regel / Logik |
 | :--- | :--- | :--- |
-| **B34 Softwareentwicklungsprojekt** | `B11 (Prog 1)` | Belegung sperren, wenn B11 fehlt |
-| **B56 Projekte in der Wirtschaft** | `B34 (Softwareentw.-Projekt)` | Belegung sperren, wenn B34 fehlt |
+| **B34 Softwareentwicklungsprojekt** | `B11 Prog 1` | Belegung sperren, wenn B11 fehlt |
+| **B56 Projekte in der Wirtschaft** | `B34 Softwareentw.-Projekt` | Belegung sperren, wenn B34 fehlt |
 | **B43 Fachpraktikum** | Min. `60 ECTS` gesamt | Blockieren, wenn `Summe(LP_bestanden) < 60` |
 | **B65 Bachelorseminar und Abschlusskolloquium / B65.1 Bachelorseminar** | Min. `177 ECTS` (einschl. erfolgreich bestandener BA-Arbeit) (s. §13 StuPO) | Vorbehaltlich Credit-Hürde |
 | **B66 Bachelorarbeit** | Min. `151 ECTS` (außerdem noch "Sonderregelung" (s. §12 StuPO) | Vorbehaltlich Credit-Hürde |
@@ -51,24 +59,25 @@ Diese Abhängigkeiten erzeugen bei Belegungsfehlern eine **Warnung** in der App 
 
 | Ziel-Modul | Empfohlene Voraussetzung (EV) |
 | :--- | :--- |
-| **B21 Programmierung 2** | `B11 (Prog 1)` **AND** `B13 (GKI)` |
-| **B22 Mathematik 2** | `B15 (Mathe 1)` |
-| **B23 Software-Engineering 1** | `B11 (Prog 1)` **AND** `B13 (GKI)` |
-| **B24 Webtechnologien** | `B11 (Prog 1)` |
-| **B25 BWL 2: Rechnungswesen** | `B14 (BWL 1)` |
-| **B26 Fremdsprache 2** | `B16 (Fremdsprache 1)` |
-| **B31 Data Science** | `B13 (GKI)` |
-| **B32 Software-Engineering 2** | `B23 (SWE 1)` |
-| **B33 Datenbanksysteme** | `B24 (Webtech)` |
-| **B34 Softwareentw.-Projekt** | `B21 (Prog 2)` **AND** `B24 (Webtech)` |
-| **B35 Projektmanagement** | `B23 (SWE 1)` |
-| **B51 Human Computer Interaction** | `B32 (SWE 2)` |
-| **B52 Verteilte Systeme** | `B24 (Webtech)` **AND** `B31 (Data Science)` |
-| **B53 Datenschutz & -sicherheit** | `B12 (Rechnerarchitektur/Betriebssys.)` |
-| **B55 Informatik & Gesellschaft** | `B42 (Wiss. Schreiben)` |
-| **B56 Projekte in der Wirtschaft** | `B21 (Prog 2)` |
-| **B61 Modellierung v. Info-Sys.** | `B33 (Datenbanken)` **AND** `B51 (HCI)` |
-| **B62 BWL 3: Berufspraxis IT** | `B14 (BWL 1)` **AND** `B25 (BWL 2)` |
+| **B21 Programmierung 2** | `B11 Prog 1` **AND** `B13 GKI` |
+| **B22 Mathematik 2** | `B15 Mathe 1` |
+| **B23 Software-Engineering 1** | `B11 Prog 1` **AND** `B13 GKI` |
+| **B24 Webtechnologien** | `B11 Prog 1` |
+| **B25 BWL 2: Rechnungswesen** | `B14 BWL 1` |
+| **B26 Fremdsprache 2** | `B16 Fremdsprache 1` |
+| **nur bei Variante 3: B36 Fremdsprache 3** (Alternative für `B63 AWE 1` & `B64 AWE 2` | `B26 Fremdsprache 2` |
+| **B31 Data Science** | `B13 GKI` |
+| **B32 Software-Engineering 2** | `B23 SWE 1` |
+| **B33 Datenbanksysteme** | `B24 Webtech` |
+| **B34 Softwareentw.-Projekt** | `B21 Prog 2` **AND** `B24 Webtech` |
+| **B35 Projektmanagement** | `B23 SWE 1` |
+| **B51 Human Computer Interaction** | `B32 SWE 2` |
+| **B52 Verteilte Systeme** | `B24 Webtech` **AND** `B31 Data Science` |
+| **B53 Datenschutz & -sicherheit** | `B12 RABS` |
+| **B55 Informatik & Gesellschaft** | `B42 Wiss. Schreiben` |
+| **B56 Projekte in der Wirtschaft** | `B21 Prog 2` |
+| **B61 Modellierung v. Info-Sys.** | `B33 Datenbanken` **AND** `B51 (HCI)` |
+| **B62 BWL 3: Berufspraxis IT** | `B14 BWL 1` **AND** `B25 BWL 2` |
 
 ***
 
@@ -77,54 +86,110 @@ Diese Abhängigkeiten erzeugen bei Belegungsfehlern eine **Warnung** in der App 
 ### Module mit Kombination harter und weicher Voraussetzungen
 | Ziel-Modul | Kombination NV & EV |
 | :--- | :--- |
-| **B34 Softwareentwicklungsprojekt** | NV: `B11 (Prog 1)` & EV: `B21 (Prog 2)` **AND** `B24 (Webtech)` |
-| **B56 Projekte in der Wirtschaft** | NV: `B34 (Softwareentw.-Projekt)` & EV: `B21 (Prog 2)` |
+| **B34 Softwareentwicklungsprojekt** | NV: `B11 Prog 1` & EV: `B21 Prog 2` **AND** `B24 Webtech` |
+| **B56 Projekte in der Wirtschaft** | NV: `B34 Softwareentw.-Projekt` & EV: `B21 Prog 2` |
 
 ### Module mit mehreren Voraussetzungen (NV & EV)
 | Ziel-Modul | NV | | EV |
 | :--- | :--- | :--- | :--- |
-| **B21 (Programmierung 2)** | NV: `B11 (Prog 1)` **AND** `B13 (GKI)` | | |
-| **B23 (Software-Engineering 1)** | | | EV: `B11 (Prog 1)` **AND** `B13 (GKI)` |
-| **B34 (Softwareentw.-Projekt)** | NV: `B11 (Prog 1)` | **AND** | EV: `B21 (Prog 2)` **AND** `B24 (Webtech)` |
-| **B52 (Verteilte Systeme)** | | | EV: `B24 (Webtech)` **AND** `B31 (Data Science)` |
-| **B56 (Projekte in der Wirtschaft)** | NV: `B34 (Softwareentw.-Projekt` | **AND** | EV: `B21 (Prog 2)` |
-| **B61 (Modellierung Informationssys.)** | | | EV: `B33 (Datenbanken)` **AND** `B51 (HCI)` |
-| **B62 (Projekte in der Wirtschaft)** | | | `B14 (BWL 1)`**AND** `B25 (BWL 2)` |
+| **B21 Programmierung 2** | NV: `B11 Prog 1` **AND** `B13 GKI` | | |
+| **B23 Software-Engineering 1** | | | EV: `B11 Prog 1` **AND** `B13 GKI` |
+| **B34 Softwareentw.-Projekt** | NV: `B11 Prog 1` | **AND** | EV: `B21 Prog 2` **AND** `B24 Webtech` |
+| **B52 Verteilte Systeme** | | | EV: `B24 Webtech` **AND** `B31 Data Science` |
+| **B56 Projekte in der Wirtschaft** | NV: `B34 Softwareentw.-Projekt` | **AND** | EV: `B21 Prog 2` |
+| **B61 Modellierung Informationssys.** | | | EV: `B33 Datenbanken` **AND** `B51 HCI` |
+| **B62 Projekte in der Wirtschaft** | | | `B14 BWL 1`**AND** `B25 BWL 2` |
 
 ---
 
-### 3. Visualisierung der Programmier-Kette (Abhängigkeitsbaum)
+### 3. Modulgruppen
+| Modulgruppe | Modul(e) und Notengewichtung |
+| :--- | :--- |
+| Betriebswirtschaftslehre | `B14 BWL 1`=0
+| | `B25 BWL 2` = 50 |
+| | `B62 BWL 3` = 50 |
+| Mathematik | `B15 Mathe 1` = 0 |
+| | `B22 Mathe 2` = 100 |
+| Software-Engineering | `B23 SWE 1` = 50 |
+| | `B32 SWE 2` = 50 |
+| gewählte Fremdsprache (Varianten 1 & 2) | `B16 Fremdspr. 1` = 0 |
+| | `B26 Fremdspr. 2` = 100 |
+| Vertiefte Fremdsprache (Variante 3) | `B16 Fremdspr. 1` = 0 |
+| | `B26 Fremdspr. 2` = 50 |
+| | `B63+64 Fremdspr. 3` = 50 |
+
+---
+
+### 4. Visualisierung der Programmier-Kette (Abhängigkeitsbaum)
 
 ```mermaid
 graph TD
-    %% --- FARB-DEFINITIONEN (CLASSDEFS) ---
-    classDef itCore fill:#e1f5fe,stroke:#01579b,stroke-width:2px,color:#000;
-    classDef math fill:#e8f5e9,stroke:#2e7d32,stroke-width:2px,color:#000;
-    classDef business fill:#fff8e1,stroke:#ffa000,stroke-width:2px,color:#000;
-    classDef language fill:#f3e5f5,stroke:#7b1fa2,stroke-width:2px,color:#000;
-    classDef practice fill:#ffe0b2,stroke:#ef6c00,stroke-width:2px,color:#000;
-    classDef ectsRequirement fill:#ffebee,stroke:#c62828,stroke-width:2px,color:#c62828,stroke-dasharray: 5 5;
-    classDef finalStep fill:#ffcdd2,stroke:#b71c1c,stroke-width:3px,color:#b71c1c;
 
-    subgraph Grundlagen [1. Semester: Fundament]
-        B11[B11 Programmierung 1]
-        B13[B13 Konzepte Informatik]
-        B12[B12 Rechnerarchitektur / BS]
-        B15[B15 Mathematik 1]
-        B14[B14 BWL 1: Grundlagen]
+    %% --- FARB-DEFINITIONEN (CLASSDEFS) ---
+    classDef bwl fill:#e65100,stroke:#ffb300,stroke-width:2px,color:#fff;
+    classDef mathe fill:#1b5e20,stroke:#66bb6a,stroke-width:2px,color:#fff;
+    classDef prog fill:#01579b,stroke:#29b6f6,stroke-width:2px,color:#fff;
+    classDef swe fill:#004d40,stroke:#26a69a,stroke-width:2px,color:#fff;
+    classDef sprache-awe fill:#4a148c,stroke:#ab47bc,stroke-width:2px,color:#fff;
+    classDef it fill:#283593,stroke:#7986cb,stroke-width:2px,color:#fff;
+    classDef praxis fill:#bf360c,stroke:#ffa726,stroke-width:2px,color:#fff;
+    classDef ectsRequirement fill:#b71c1c,stroke:#ff5252,stroke-width:2px,color:#fff,stroke-dasharray: 5 5;
+    classDef wissenschaft fill:#880e4f,stroke:#ff80ab,stroke-width:3px,color:#fff;
+    classDef optional fill:#424242,stroke:#bdbdbd,stroke-width:2px,color:#fff;
+
+    subgraph Semester1 [1. Semester: keine Voraussetzungen]
+        B11[B11 Prog 1]
+        B12[B12 RABS]
+        B13[B13 GKI]
+        B14[B14 BWL 1]
+        B15[B15 Mathe 1]
         B16[B16 Fremdsprache 1]
     end
 
-    subgraph Aufbau [2. bis 4. Semester: Vertiefung]
-        B21[B21 Programmierung 2]
-        B22[B22 Mathematik 2]
-        B23[B23 Software-Engineering 1]
-        B24[B24 Webtechnologien]
-        B25[B25 BWL 2: Rechnungswesen]
+    subgraph Semester2 [2. Semester]
+        B21[B21 Prog 2]
+        B22[B22 Mathe 2]
+        B23[B23 SWE 1]
+        B24[B24 WebTech]
+        B25[B25 BWL 2]
         B26[B26 Fremdsprache 2]
+    end
+
+    subgraph Semster3 [3. Semester]
         B31[B31 Data Science]
-        B32[B32 Software-Engineering 2]
+        B32[B32 SWE 2]
         B33[B33 Datenbanksysteme]
+        B34[Softwareent.-Projekt MG]
+        B34.1[Softwareent.-Projekt]
+        B34.2[Arbeitswelt IT]
+        B35[Projektmanagement]
+        B35.1[Agiles Projektmanagement]
+        B35.2[Konfliktm. & Mediation]
+    end
+
+    subgraph Semester4 [4. Semester: Praktikum]
+        B41[B41 WP Wirtschaftsinf. 1]
+        B42[B42 Wissensch. Schreiben]
+        B43[Fachpraktikum]
+    end
+
+    subgraph Semester5 [5. Semester: Mobilitätssemester]
+        B51[B51 HCI]
+        B52[B52 Verteilte Systeme]
+        B53[B53 Datenschutz & -sicherh.]
+        B54[B54 WP Wirtschaftsinf. 2]
+        B55[B55 Informatik & Gesellschaft]
+        B56[B56 Projekte in der Wirtschaft]
+    end
+
+    subgraph SEmester6 [6. Semester: BA-Arbeit]
+        B61[B61 Modellierung Inf.-Systeme]
+        B62[B62 BWL 3]
+        B63[B63 AWE1]
+        B64[B64 AWE2]
+        B65[B65 Bachelorseminar & Kolloquium]
+        B65.1[B65.1 Bachelorseminar]
+        B66[B66 Bachelorarbeit]
     end
 
     subgraph ECTS [geforderte ECTS]
@@ -133,25 +198,6 @@ graph TD
         ECTS177[Min. 171 ECTS]
     end
 
-    subgraph PraxisUndProjekte [Praxis, WP & Abschluss]
-        B34[B34 SE-Projekt]
-        B35[B35 Projektmanagement]
-        B41[B41 WP Wirtschaftsinformatik 1]
-        B42[B42 Wissenschaftliches Schreiben]
-        B43[Fachpraktikum]
-        B51[B51 HCI]
-        B52[B52 Verteilte Systeme]
-        B53[B53 Datenschutz & -sicherheit]
-        B54[B54 WP Wirtschaftsinformatik 2]
-        B55[B55 Informatik und Gesellschaft]
-        B56[B56 Projekte in der Wirtschaft]
-        B61[B61 Modellierung Info-Systeme]
-        B62[B62 BWL 3: Berufspraxis IT]
-        B63[B63 AWE-Modul 1]
-        B64[B64 AWE-Modul 2]
-        B65[B65 Bachelorseminar & Kolloquium]
-        B66[B66 Bachelorarbeit]
-    end
 
     %% --- VERKNÜPFUNGEN / KANTEN ---
     B11 -->|EV| B21
@@ -195,10 +241,12 @@ graph TD
     ECTS151 -->|NV| B66
 
     %% --- KLASSEN-ZUWEISUNG DER KNOTEN ---
-    class B11,B13,B12,B21,B23,B24,B31,B32,B33,B34,B35,B41,B51,B52,B53,B54,B56,B61 itCore;
-    class B15,B22 math;
-    class B14,B25,B62 business;
-    class B16,B26 language;
-    class B42,B43,B55,B63,B64,B65 practice;
-    class B66 finalStep;
+    class B14,B25,B62 bwl;
+    class B15,B22 mathe;
+    class B11,B21 prog;
+    class B23,B32 swe;
+    class B16,B26,B63,B64 sprache-awe;
+    class B12,B13,B24,B31,B33,B41,B51,B52,B53,B54,B61 it;
+    class B34,B34.1,B34.2,B35,B35.1,B35.2,B43,B56 praxis;
+    class B42,B55,B65,B65.1,B66 wissenschaft;
     class ECTS60,ECTS151,ECTS177 ectsRequirement;
