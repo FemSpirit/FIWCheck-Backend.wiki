@@ -1,11 +1,24 @@
-Im Folgenden halten wir fest, wie wir zusammenarbeiten möchten. Diese Wiki-Seite dient dabei als Single Source of Truth, kann aber auch bei Anpassungsbedarf und nach gemeinsamen Beschlüssen laufend angepasst und erweitert werden.
+> 📌 **Status:** `🟡 In Bearbeitung`  
+> 👤 **Autorin:** @annika-schwarz  
+> 🔍 **Review:** @teammitglied-name  
+> 📅 **Zuletzt geprüft:** dd.mm.2026  
+
+Im Folgenden halten wir fest, wie wir zusammenarbeiten möchten und auf welche Konventionen wir uns geeinigt haben. Diese Wiki-Seite dient dabei als Single _Source of Truth_, kann aber bei Anpassungsbedarf und nach gemeinsamen Beschlüssen laufend angepasst und erweitert werden.
 
 ## Meetings & Kommunikation 
 
-Rollen: Fokusser,Timekeeper, Protokoll
-Pro Woche werden via Glücksrad immer am Do die Rollen zugewiesen 
+| Wann? | Was? |
+| :-- | :-- |
+| donnerstags | Projekttag in Präsenz |  
+| montags | 17:30 Uhr: Weekly online |
+| dienstags | vor Review Code Freeze / alle PRs abgearbeitet |
+| mittwochs | vor Review Austausch aktueller Stand / Vorbereitung Review |
 
-Meetings werden protokolliert und in der HTW Cloud unter Protolle abgelegt. Die Dateibenennung folgt dem Schema: yyyy-mm-dd_Protokoll_[Projekttag oder Weekly]
+Immer donnerstags werden jeweils für eine Woche per Glücksrad die Rollen **Protokoll, Focus Keeper und Time Keeper** festgelegt.
+
+Meetings in größerer Gruppe werden protokolliert und in der HTW Cloud im Ordner Protokolle abgelegt: https://cloud.htw-berlin.de/f/170481207  
+Die Dateibenennung folgt dem Schema: yyyy-mm-dd_Protokoll_[Projekttag oder Weekly]
+
 
 Nach Erstellung PR: kurzer Hinweis in WhatsApp mit Kennzeichnung FE oder BE, #Nr und kurze Beschreibung
 
