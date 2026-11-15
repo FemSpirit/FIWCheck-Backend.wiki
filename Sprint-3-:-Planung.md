@@ -21,9 +21,9 @@ In der letzten Sprintwoche 27.11-03.13.2026 soll außerdem ein gemeinsamer Anwen
 Jedes Pair besteht aus einem Backend- und einem Frontend-Mitglied. Gemeinsam übernehmen die beiden Teammitglieder die Bearbeitung eines Epics und arbeiten an den dazugehörigen Aufgaben.
 
 Ziele dieser Arbeitsweise:
--Besserer Austausch: Durch die enge Zusammenarbeit soll die Kommunikation zwischen Backend und Frontend verbessert werden.
--Gegenseitige Unterstützung: Wenn ein Teammitglied unter Zeitdruck gerät oder bei einer Aufgabe Schwierigkeiten hat, kann das andere Teammitglied unterstützen.
--Bessere Abstimmung: Durch die gemeinsame Bearbeitung eines Epics sollen Schnittstellenprobleme frühzeitig erkannt und vermieden werden.
+- Besserer Austausch: Durch die enge Zusammenarbeit soll die Kommunikation zwischen Backend und Frontend verbessert werden.
+- Gegenseitige Unterstützung: Wenn ein Teammitglied unter Zeitdruck gerät oder bei einer Aufgabe Schwierigkeiten hat, kann das andere Teammitglied unterstützen.
+- Bessere Abstimmung: Durch die gemeinsame Bearbeitung eines Epics sollen Schnittstellenprobleme frühzeitig erkannt und vermieden werden.
 
 ## Pair-Programming-Aufteilung
 
