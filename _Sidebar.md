@@ -5,7 +5,7 @@
 * **Produkt**
 
 * **Sprint-Dokumentation**
-  * [[Sprint 3 ]]
+  * [[Sprint 3 : Planung]]
 * **Anforderungen & Analysen**
   * [[Domain Knowledge StuPOs]]
   * [[Analyse der Modulvoraussetzungen (Verkettung & Sperren)]]
