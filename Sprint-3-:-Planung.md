@@ -32,3 +32,15 @@ Ziele dieser Arbeitsweise:
 | Annika | Oromia | Epic : Modulinformationen |
 | Jessi | Antonia | Epic : Semesterplan erstellen |
 | Melanie | Laura | Epic : Persönliche Profilseite|
+
+**Zusätzliche Unterstützung:**
+- **Natalia:** Springer – unterstützt flexibel dort, wo gerade Hilfe benötigt wird. Zusätzlich übernimmt sie die Bearbeitung folgender User Stories:
+  - US : Testdatenbank für automatisierte Backend-Tests einrichten
+  - US :  CI/CD-Pipeline einrichten
+
+
+
+
+
+
+
