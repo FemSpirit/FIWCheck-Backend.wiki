@@ -25,10 +25,10 @@ Ziele dieser Arbeitsweise:
 -Gegenseitige Unterstützung: Wenn ein Teammitglied unter Zeitdruck gerät oder bei einer Aufgabe Schwierigkeiten hat, kann das andere Teammitglied unterstützen.
 -Bessere Abstimmung: Durch die gemeinsame Bearbeitung eines Epics sollen Schnittstellenprobleme frühzeitig erkannt und vermieden werden.
 
+## Pair-Programming-Aufteilung
 
-
-
-
-
-
-
+| Backend-Mitglied | Frontend-Mitglied | Zugeordnetes Epic |
+| :-- | :-- | :-- |
+| Annika | Oromia | Epic : Modulinformationen |
+| Jessi | Antonia | Epic : Semesterplan erstellen |
+| Melanie | Laura | Epic : Persönliche Profilseite|
