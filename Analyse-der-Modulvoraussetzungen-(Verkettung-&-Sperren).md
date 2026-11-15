@@ -29,6 +29,20 @@
 
 `B64 AWE 2`
 
+**Wahlpflichtmodule (Wirtschafts-)Informatik (`B41 WI 1`& `B54 WI 2`)**
+
+`WP4 Vertiefung in Datenschutz und Datensicherheit`
+
+`WP5 IT-Security`
+
+`WP10 Ethik in Informatik`
+
+`WP14 Besondere Kapitel der Informatik`
+
+`WP15 Besondere Kapital der Wirtschaftsinformatik`
+
+***
+
 ### 1. Differenzierung der Voraussetzungstypen
 
 Die StuPO unterscheidet drei Typen von Voraussetzungen, die im Code unterschiedlich behandelt werden müssen:
@@ -52,7 +66,7 @@ Für den Validierungs-Algorithmus der App müssen folgende strikte Sperren einge
 | **B65 Bachelorseminar und Abschlusskolloquium / B65.1 Bachelorseminar** | Min. `177 ECTS` (einschl. erfolgreich bestandener BA-Arbeit) (s. §13 StuPO) | Vorbehaltlich Credit-Hürde |
 | **B66 Bachelorarbeit** | Min. `151 ECTS` (außerdem noch "Sonderregelung" (s. §12 StuPO) | Vorbehaltlich Credit-Hürde |
 
----
+***
 
 ### 3. Matrix der Empfohlenen Voraussetzungen (Soft Constraints / App-Warnungen)
 Diese Abhängigkeiten erzeugen bei Belegungsfehlern eine **Warnung** in der App (z.B. *"Achtung: Für dieses Modul wird empfohlen B11 bestanden zu haben"*):
@@ -78,6 +92,17 @@ Diese Abhängigkeiten erzeugen bei Belegungsfehlern eine **Warnung** in der App 
 | **B56 Projekte in der Wirtschaft** | `B21 Prog 2` |
 | **B61 Modellierung v. Info-Sys.** | `B33 Datenbanken` **AND** `B51 (HCI)` |
 | **B62 BWL 3: Berufspraxis IT** | `B14 BWL 1` **AND** `B25 BWL 2` |
+| **_Wahlpflichtmodule (Wirtschafts-)Informatik_** | | 
+| **WP1 Machine Learning** | `B31 Data Science` |
+| **WP2 Deep Learning** | `B31 Data Science` |
+| **WP3 Vertiefung in Datenbanken und Datenstrukturen** | `B33 Datenbanken` |
+| **WP6 Programmierung mit Python** | `B24 Webtech` |
+| **WP7 DevOps** | `B32 SWE 2` |
+| **WP8 Cloud Computing** | `B24 Webtech` |
+| **WP9 Micro-Service-Architekturen** | `B24 Webtech` |
+| **WP11 Business Intelligence** | `B33 Datenbanken`|
+| **WP12 Design Patterns** | `B22 Mathe 2`|
+| **WP13 Progressive Web Apps** | `B24 Webtech` |  
 
 ***
 
