@@ -2,7 +2,7 @@
 <body>
 <!--StartFragment--><html><head></head><body><h1>Sprint 3 : Planung</h1>
 <p>📌 Status: <code>🟡 In Bearbeitung</code><br>
-👤 Autorin: @s0596415<br>
+👤 Autorin: Natalia Kaczor<br>
 🔍 Review: @teammitglied<br>
 📅 Zuletzt geprüft: dd.mm.2026</p>
 
