@@ -1,10 +1,10 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>Sprint 3 : Planung</h1>
-<p>📌 Status: <code>🟡 In Bearbeitung</code><br>
+<p>📌 Status: <code>🟢 Freigegeben</code><br>
 👤 Autorin: Natalia Kaczor<br>
-🔍 Review: @teammitglied<br>
-📅 Zuletzt geprüft: dd.mm.2026</p>
+🔍 Review: @all<br>
+📅 Zuletzt geprüft: 16.11.2026</p>
 
 ## Sprint-Ziel
 
