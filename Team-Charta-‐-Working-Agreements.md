@@ -1,7 +1,7 @@
-> 📌 **Status:** `🟡 In Bearbeitung`  
+> 📌 **Status:** `🟢 Freigegeben`  _Themen "Meetings & Kommunikation" & "Git & GitHub"_  
 > 👤 **Autorin:** @annika-schwarz  
-> 🔍 **Review:** @teammitglied-name  
-> 📅 **Zuletzt geprüft:** dd.mm.2026  
+> 🔍 **Review:** @all    
+> 📅 **Zuletzt geprüft:** 16.11.2026  
 
 ***  
 
