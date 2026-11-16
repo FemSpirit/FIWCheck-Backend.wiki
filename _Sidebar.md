@@ -23,6 +23,6 @@
 
 * **Frontend**
   * [[Prototyp]]
-  * [[Seiten und ihere funktionen]]
+  * [[Seiten und ihre Funktionen]]
   * [[Farben und Typografie]]
 
