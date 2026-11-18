@@ -34,7 +34,19 @@ Nach einem Merge kurze Nachricht "Bitte BE/FE pullen"
 
 ***  
 
-# Git & GitHub
+# Git & GitHub  
+
+### Einstellung als globaler User
+
+Damit du überall unter demselben Namen und derselben Mail(HTW-Mail) agierst und commitest, öffne dein normales Terminal auf deinem Rechner. Gib nacheinander folgende Befehle ein:  
+
+`git config --global user.name "Dein Name"`  
+`git config --global user.email "vorname.nachname@student.htw-berlin.de"`  
+
+Um zu überprüfen, ob es geklappt hat, gib folgenden Befehl ein:  
+`git config --global --list`  
+
+***
 
 ### Branch für eine Task aus dem Kanban-Board heraus erstellen
 
