@@ -16,7 +16,7 @@
   * [[Beispiel für einen ungültigen Studienplan]]
 
 * **Systemarchitektur & -design**
-  * [[ER Modell]]
+  * [[ER Modell und relationales Datenbankschema]]
 
 * **Projektorganisation**
   * [[Team Charta ‐ Working Agreements]]
