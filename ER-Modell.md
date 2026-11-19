@@ -39,6 +39,6 @@ Belegung : { [belegung_id : BIGINT; status : VARCHAR(20); teilnote : DECIMAL(2,1
 
 Semesterplan : { [semesterplan_id : BIGINT; semester : INTEGER; student_id : BIGINT] }
 
-
+```
 **Tabellarische Schemadarstellung**
 * [Tabellarische Schemadarstellung.pdf](https://github.com/user-attachments/files/35110992/Tabellarische.Schemadarstellung.pdf)
