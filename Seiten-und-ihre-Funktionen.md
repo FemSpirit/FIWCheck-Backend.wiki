@@ -20,7 +20,14 @@
 - Hinweise: Profil unvollständig; unter 30 LP nach drei Semestern mit „Beratung wünschen"
 
 ## Profil – Angaben pflegen
-Name, HTW-Mail (gesperrt), Studiengang (gesperrt), **StuPO (gesperrt)**, Studienmodell, **AWE-Variante (jederzeit änderbar)**, Startsemester, Beratungswunsch.
+- Name
+- HTW-Mail (gesperrt)
+- Studiengang (gesperrt)
+- **StuPO (gesperrt)**
+- Studienmodell
+- **AWE-Variante (jederzeit änderbar)**
+- Startsemester
+- Beratungswunsch
 
 ## Semesterplan – Semester planen
 - Tab: Dein persönlicher Semesterplan | Algorithmischer Vorschlag nach der StuPO
