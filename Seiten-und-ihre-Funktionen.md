@@ -1,7 +1,7 @@
 # Seiten und Funktionen
 
 📌 Status: `🟡 In Bearbeitung`  
-👤 Autorin: @s0596415 @krakersiq                  
+👤 Autorin: @s0596415, @krakersiq                  
 🔍 Review: @teammitglied-name  
 📅 Zuletzt geprüft: dd.mm.2026
 
