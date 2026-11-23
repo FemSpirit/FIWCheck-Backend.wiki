@@ -1,7 +1,7 @@
 # Seiten und Funktionen
 
 📌 Status: `🟡 In Bearbeitung`  
-👤 Autorin: @s0596415  
+👤 Autorin: @s0596415 @krakersiq                  
 🔍 Review: @teammitglied-name  
 📅 Zuletzt geprüft: dd.mm.2026
 
@@ -22,7 +22,8 @@
 ## Profil – Angaben pflegen
 Name, HTW-Mail (gesperrt), Studiengang (gesperrt), **StuPO (gesperrt)**, Studienmodell, **AWE-Variante (jederzeit änderbar)**, Startsemester, Beratungswunsch.
 
-## Stundenplan – Semester planen
+## Semesterplan – Semester planen
+- Tab: Dein persönlicher Semesterplan | Algorithmischer Vorschlag nach der StuPO
 - Semester-Leiste: aktuelles und kommende Semester bis zur geplanten Studiendauer, je mit LP und Balken
 - Liste der geplanten Module mit „Entfernen"
 - „Module hinzufügen": offene und durchgefallene Module, sortiert nach Nähe zum Semester, Label „passt hierher" und „wiederholen"
