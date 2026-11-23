@@ -45,10 +45,15 @@ Name, HTW-Mail (gesperrt), Studiengang (gesperrt), **StuPO (gesperrt)**, Studien
 - Professor_in (anonymisiert, Gruppen ab 5 Personen): Kennzahlen, Bestehensquote je Modul, Rückmeldung nach dem 1. Semester, Logins der letzten 30 Tage, Beratungswünsche, geplante Belegungen, Gründe für Abbruch oder Exmatrikulation
 
 ## Kalender – Termine
-Oktober 2026 bis Februar 2027. Donnerstage sind als Präsenztag markiert (9:30–15:30). Termine: Sprint-Reviews 22.10., 12.11., 3.12., 7.1., 28.1.; Zwischenprüfung 26.11.; Release 3.2.2027; Abschlusspräsentation und Messe 10.2.2027.
+Oktober 2026 bis Februar 2027. 
+Donnerstage sind als Präsenztag markiert (9:30–15:30). 
+Termine: Sprint-Reviews 22.10., 12.11., 3.12., 7.1., 28.1.; 
+Zwischenprüfung 26.11.; 
+Release 3.2.2027; 
+Abschlusspräsentation und Messe 10.2.2027.
 
 ## Hilfe
 FAQ zum Ausklappen: Bereiche, Note eintragen, Warnung im Stundenplan, StuPO nicht änderbar, Datenschutz.
 
-## Einstellung
+## Einstellungen
 Hell/Dunkel, Erinnerungen, geplante Studiendauer (6, 7 oder 8 Semester), Konto löschen mit optionaler anonymer Frage nach dem Grund.
