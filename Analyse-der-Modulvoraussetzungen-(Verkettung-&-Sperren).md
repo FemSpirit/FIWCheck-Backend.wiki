@@ -52,6 +52,7 @@ Die StuPO unterscheidet drei Typen von Voraussetzungen, die im Code unterschiedl
 | **Notwendige Voraussetzung (NV)** | Harte Sperre (z. B. rote Blockade) | Modul **kann nicht** belegt werden, solange die NV-Prüfungsleistung nicht als bestanden markiert ist. |
 | **Empfohlene Voraussetzung (EV)** | Weiche Warnung (z. B. gelber Hinweis) | Modul **kann** belegt werden; die App zeigt lediglich einen Empfehlungshinweis an. |
 | **ECTS-Schwellenwert (ECTS-Cap)** | Fortgeschrittenensperre | Modul setzt eine globale Mindestanzahl an absolvierten ECTS voraus (z. B. Fachpraktikum). |
+| **Rahmen-StuPO-Bestimmung** | Fortgeschrittenensperre | Anmeldung zur BA-Arbeit setzt das erfolgreiche Bestehen aller Module aus Semester 1-3 voraus |
 
 ***
 
@@ -207,7 +208,7 @@ graph TD
         B56[B56 Projekte in der Wirtschaft]
     end
 
-    subgraph SEmester6 [6. Semester: BA-Arbeit]
+    subgraph Semester6 [6. Semester: BA-Arbeit]
         B61[B61 Modellierung Inf.-Systeme]
         B62[B62 BWL 3]
         B63[B63 AWE1]
@@ -217,10 +218,11 @@ graph TD
         B66[B66 Bachelorarbeit]
     end
 
-    subgraph ECTS [geforderte ECTS]
+    subgraph ECTS [geforderte ECTS & Module]
         ECTS60[Min. 60 ECTS]
         ECTS151[Min. 151 ECTS]
         ECTS177[Min. 171 ECTS]
+        ModuleSem1-3[Module aus Semester 1-3]
     end
 
 
@@ -274,4 +276,4 @@ graph TD
     class B12,B13,B24,B31,B33,B41,B51,B52,B53,B54,B61 it;
     class B34,B34.1,B34.2,B35,B35.1,B35.2,B43,B56 praxis;
     class B42,B55,B65,B65.1,B66 wissenschaft;
-    class ECTS60,ECTS151,ECTS177 ectsRequirement;
+    class ECTS60,ECTS151,ECTS177,ModuleSem1-3 ectsRequirement;
