@@ -56,7 +56,7 @@ Um zu überprüfen, ob es geklappt hat, gib folgenden Befehl ein:
 [Anleitung_FeatureBranches_erstellen_v2.pdf](https://github.com/user-attachments/files/34874941/Anleitung_FeatureBranches_erstellen_v2.pdf)
 
 **Kurzanleitung**  
-In der Task rechts unter "Development" "create Branch" klicken. Bei der Erstellung auf die Zuordnung zum richtigen Repository achten! **(Wichtig, da später der Branch auf das hier ausgewählte Repository gepusht wird!)** Der Branch ist nun im Remote Repository angelegt. Im lokalen Repository mit `git pull´ im lokalen main-Branch den aktuellen stand mitsamt aller Branches holen. Danach mit `git switch #[issue n°]-[feature-branch-name]` in den Branch wechseln. 
+In der Task rechts unter "Development" "create Branch" klicken. Bei der Erstellung auf die Zuordnung zum richtigen Repository achten! **(Wichtig, da später der Branch auf das hier ausgewählte Repository gepusht wird!)** Der Branch ist nun im Remote Repository angelegt. Im lokalen Repository mit `git pull` im lokalen main-Branch den aktuellen stand mitsamt aller Branches holen. Danach mit `git switch [issue n°]-[feature-branch-name]` in den Branch wechseln. 
 
 **Branches für User Story-bezogene Fixes & Refactorings**  
 Wenn kleine Fehler oder die Notwendigkeit des Umbennens oder des Umstrukturierens während der Arbeit an einer aktuellen oder kürzlich abgeschlossenen User Story aufgefallen sind, wird eine Task (Sub-Issue) mit aussagekräftigem Titel erstellt und mit dieser US verknüpft und dort heraus ein Branch erstellt. 
