@@ -1,7 +1,9 @@
 > 📌 **Status:** `🟢 Abgeschlossen`  
 > 👤 **Autorin:** @jessihoang  
-> 🔍 **Review:** -- 
-> 📅 **Zuletzt geprüft:** 19.11.2026
+> 🔍 **Review:** @annika-schwarz 
+> 📅 **Zuletzt geprüft:** 08.12.2026
+
+zu Canva (Read-Only-Link): https://canva.link/kvgvpqpwwctbj45
 
 ---
 
@@ -10,7 +12,8 @@ Dieses Entity-Relationship-Modell bildet die zentrale Datenbankstruktur für uns
 
 ## 2. Entity-Relationship-Modell
 Die vollständige grafische Darstellung der Entitäten, Attribute und Beziehungen befindet sich in folgender Datei:
-* 📄 [ER Modell.pdf](https://github.com/user-attachments/files/35110440/ER.Modell.pdf)
+<img width="1000" alt="ERD-Team FemSpirit  FIWCheck (1)" src="https://github.com/user-attachments/assets/593c378a-e9cb-46fc-8669-12c231c7984a" />
+
 
 ## 3. Relationales Datenbankschema
 Das aus dem ER-Modell abgeleitete relationale Schema umfasst insgesamt **11 Entitäten** inklusive ihrer Primär- und Fremdschlüssel sowie Datentypen:
@@ -21,15 +24,17 @@ Role : { [role_id : BIGINT; name : VARCHAR(50)] }
 
 User : { [user_id : BIGINT; name : VARCHAR(30); email : VARCHAR(50); password : VARCHAR(255); role_id : BIGINT] }
 
-Student : { [student_id : BIGINT; letzterLogin : TIMESTAMP; vollzeit : BOOLEAN; studiumBeginn : VARCHAR(20); aweVariante : INTEGER; stupo_id : BIGINT] }
+Student : { [student_id : BIGINT; letzter_login : TIMESTAMP; vollzeit : BOOLEAN; studium_beginn : VARCHAR(20); awe_variante : INTEGER; stupo_id : BIGINT] }
 
 Lecturer : { [lecturer_id : BIGINT] }
 
-Stupo : { [stupo_id : BIGINT; gueltigAb : INTEGER] }
+Stupo : { [stupo_id : BIGINT; gueltig_ab : INTEGER] }
 
-Modul : { [modul_id : BIGINT; modulnummer : VARCHAR(10); bezeichnung : VARCHAR(50); beschreibung : TEXT; ects : INTEGER; pflichtart : BOOLEAN; angebotssemester : VARCHAR(20); empfohlendesSemester : INTEGER; fliesstInGesamtnote : INTEGER; zeugnisrelevant : BOOLEAN; stupo_id : BIGINT; modulgruppe_id : BIGINT] }
+Modul : { [modul_id : BIGINT; modulnummer : VARCHAR(10); modul_bezeichnung : VARCHAR(50); modul_beschreibung : TEXT; ects : INTEGER; pflichtart : BOOLEAN; angebotssemester : VARCHAR(20); empfohlendes_semester : INTEGER; fliesst_in_modulgruppennote : INTEGER; zeugnisrelevant : BOOLEAN; stupo_id : BIGINT; modulgruppe_id : BIGINT] }
 
-Modulgruppe : { [modulgruppe_id : BIGINT; bezeichnung : VARCHAR(50)] }
+Modulgruppe : { [modulgruppe_id : BIGINT; modulgruppe_bezeichnung : VARCHAR(50)] }
+
+Fachgruppe : { [fachgruppe_id : BIGINT; fachgruppe_bezeichnung] }
 
 Modul_Voraussetzung : { [voraussetzung_id : BIGINT; modul_id : BIGINT; voraussetzung_modul_id : BIGINT; voraussetzungstyp : VARCHAR(10)] }
 
@@ -41,4 +46,5 @@ Semesterplan : { [semesterplan_id : BIGINT; semester : INTEGER; student_id : BIG
 
 ```
 **Tabellarische Schemadarstellung**
-* [Tabellarische Schemadarstellung.pdf](https://github.com/user-attachments/files/35110992/Tabellarische.Schemadarstellung.pdf)
+<img width="1000" alt="ERD-Team FemSpirit  FIWCheck (2)" src="https://github.com/user-attachments/assets/6b5f67a5-adfb-4170-9148-8242c394f6b6" />
+
