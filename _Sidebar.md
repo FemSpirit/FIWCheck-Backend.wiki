@@ -17,6 +17,7 @@
 
 * **Systemarchitektur & -design**
   * [[ER Modell und relationales Datenbankschema]]
+  * [[Stammdateneinträge in der Datenbank]]
 
 * **Projektorganisation**
   * [[Team Charta ‐ Working Agreements]]
