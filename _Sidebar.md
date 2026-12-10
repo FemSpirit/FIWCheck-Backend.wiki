@@ -6,6 +6,8 @@
 
 * **Sprint-Dokumentation**
   * [[Sprint 3 : Planung]]
+  * [[Sprint 4 : Planung]]
+
 * **Anforderungen & Analysen**
   * [[Domain Knowledge StuPOs]]
   * [[Analyse der Modulvoraussetzungen (Verkettung & Sperren)]]
