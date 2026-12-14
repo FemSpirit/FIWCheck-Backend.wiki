@@ -3,7 +3,7 @@
 > 🔍 **Review:** @teammitglied-name  
 > 📅 **Zuletzt geprüft:** dd.mm.2026
 
-In der Datenbank werden beim Starten der Anwendung folgende Tabellen via Seeder in der angegeben Reihenfolge befüllt bzw. geupdatet:  
+In der Datenbank werden beim Starten der Anwendung folgende Tabellen via Seeder in der angegeben Reihenfolge befüllt bzw. geupdatet, da sie abhängig von einander sind:  
 
 1. Stupo
 2. Modulgruppe
@@ -11,6 +11,16 @@ In der Datenbank werden beim Starten der Anwendung folgende Tabellen via Seeder 
 4. Modul (Basisdaten mit Platzhaltertexten im Feld 'modul_beschreibung')
 5. Modulbeschreibungen
 6. ModulVoraussetzung
+
+Unabhängig davon wird die Tabelle 'Role' befüllt.
+
+***
+
+# Role-Dateneinträge
+
+1. `"student"`  
+2. `"lecturer"`
+3. `"admin"`
 
 ***
 
