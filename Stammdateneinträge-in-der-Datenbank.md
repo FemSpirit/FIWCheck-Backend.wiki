@@ -10,17 +10,18 @@ In der Datenbank werden beim Starten der Anwendung folgende Tabellen via Seeder 
 3. Fachgruppe
 4. Modul (Basisdaten mit Platzhaltertexten im Feld 'modul_beschreibung')
 5. Modulbeschreibungen
+6. ModulVoraussetzung
 
 ***
 
-# Stupo-Dateneinträge
+# Stupo-Dateneinträge (ORDER 1)
 
 1. `gueltig_ab = 2024`
 2. `gueltig_ab = 2014`
 
 ***
 
-# Modulgruppe
+# Modulgruppe-Dateneinträge (ORDER 2)
 
 1. `modulgruppe_bezeichnung = Betriebswirtschaftslehre`
 2. `modulgruppe_bezeichnung = Mathematik`
@@ -35,7 +36,7 @@ In der Datenbank werden beim Starten der Anwendung folgende Tabellen via Seeder 
 
 ***
 
-# Fachgruppe
+# Fachgruppe-Dateneinträge (ORDER 3)
 
 1. `fachgruppe_bezeichnung = Informatik`
 2. `fachgruppe_bezeichnung = Wirtschaft`
@@ -47,7 +48,7 @@ In der Datenbank werden beim Starten der Anwendung folgende Tabellen via Seeder 
 
 ***
 
-# Modul (Basisdaten)
+# Modul-Dateneinträge (Basisdaten) (ORDER 4)
 
 1. `"B11", "Programmierung 1", "Hier kommt die Beschreibung für Modul B11 hin", 6, "4/2", "SL/PCÜ", true, "WiSe", 1, 0, false, false, stupo2024, fgInformatik, mgProg`
 2. `"B12", "Rechnerarchitektur/Betriebssysteme", "Hier kommt die Beschreibung für Modul B12 hin", 5, "2/2", "SL/PCÜ", true, "WiSe", 1, null, true, false, stupo2024, fgInformatik, null`
@@ -89,6 +90,40 @@ In der Datenbank werden beim Starten der Anwendung folgende Tabellen via Seeder 
 
 ***
 
-# Modulbeschreibungen
+# Modulbeschreibungen-Dateneinträge (ORDER 5)
 
 Die Modulbeschreibungen werden im Seeder aus den Markdown-Dateien unter `src > main > resources > modul-beschreibungen` ausgelesen und jeweils im Feld `modul_beschreibung` auf Basis der Modulnummer eingetragen. Dafür wird aus den Dateienamen der Markdown-Dateien jeweils die Modulnummer durch eine Methode extrahiert, d.h. zum Beispiel die Datei `B11.md` wird dem Modul mit der Modulnummer B11 zugeordnet.
+
+***
+
+# Modul Voraussetzungen-Dateneinträge (ORDER 6)
+
+> NV ( Notwendige Voraussetzungen )  
+1. `"B34", "B11", "NV"`  
+2. `"B56", "B34", "NV"`  
+
+> EV ( Empfohlene Voraussetzungen )  ohne Wahlpflichtmodule sowie Praktikum, Bachelorarbeit und Kolloquium  
+3. `"B21", "B11", "EV"`  
+4. `"B21", "B13", "EV"`  
+5. `"B22", "B15", "EV"`  
+6. `"B23", "B11", "EV"`  
+7. `"B23", "B13", "EV"`  
+8. `"B24", "B11", "EV"`  
+9. `"B25", "B14", "EV"`  
+10. `"B26", "B16", "EV"`  
+11. `"B31", "B13", "EV"`  
+12. `"B32", "B23", "EV"`  
+13. `"B33", "B24", "EV"`  
+14. `"B34", "B21", "EV"`  
+15. `"B34", "B24", "EV"`  
+16. `"B35", "B23", "EV"`  
+17. `"B51", "B32", "EV"`  
+18. `"B52", "B24", "EV"`  
+19. `"B52", "B31", "EV"`  
+20. `"B53", "B12", "EV"`  
+21. `"B55", "B42", "EV"`  
+22. `"B56", "B21", "EV"`  
+23. `"B61", "B33", "EV"`  
+24. `"B61", "B51", "EV"`  
+25. `"B62", "B14", "EV"`  
+26. `"B62", "B25", "EV"`
