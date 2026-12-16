@@ -1,7 +1,7 @@
-> 📌 **Status:** `🔵 Bereit für Review`  
+> 📌 **Status:** `🟢 Freigegeben`  
 > 👤 **Autorin:** @annika-schwarz  
-> 🔍 **Review:** @teammitglied-name  
-> 📅 **Zuletzt geprüft:** dd.mm.2026
+> 🔍 **Review:** @nataliakaczor 
+> 📅 **Zuletzt geprüft:** 15.12.2026
 
 In der Datenbank werden beim Starten der Anwendung folgende Tabellen via Seeder in der angegeben Reihenfolge befüllt bzw. geupdatet, da sie abhängig von einander sind:  
 
