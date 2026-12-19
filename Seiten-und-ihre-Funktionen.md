@@ -18,7 +18,6 @@
 - Kennzahlen: LP von 180, gewichteter Notenschnitt, belegte Module
 - Aktuelles Semester als Modulkarten, nächste drei Termine
 - Hinweise: Profil unvollständig; unter 30 LP nach drei Semestern mit „Beratung wünschen"
-<img width="1920" height="824" alt="grafik" src="https://github.com/user-attachments/assets/c095fe55-c1e0-47cf-b6b0-a558d0bafa0c" />
 
 ## Profil – Angaben pflegen
 - Name
